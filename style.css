@@ -1,0 +1,57 @@
+body {
+    background-image: url(img/backgroundcover.jpg);
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.36);
+    background-blend-mode: multiply;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.pp {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+
+.sosmedicon {
+    width: 50px;
+    height: 50px;
+}
+
+.sosmed-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  gap: 50px;
+}
+
+.sosmed-container a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.nametag-grid {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.nametag-grid h3 {
+  display: inline;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 25px;
+  color: aliceblue;
+}
+
+    
